@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Browse Menu - Food Delivery</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f8f9fa;
+    }
+
+    header {
+      background: #e63946;
+      color: white;
+      padding: 15px 30px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+    }
+
+    .menu-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 30px;
+    }
+
+    .menu-item {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0px 6px 12px rgba(0,0,0,0.1);
+      text-align: center;
+      padding: 20px;
+      transition: 0.3s;
+    }
+
+    .menu-item:hover {
+      transform: scale(1.05);
+    }
+
+    .menu-item img {
+      width: 100%;
+      height: 180px;
+      border-radius: 12px;
+      object-fit: cover;
+    }
+
+    .menu-item h3 {
+      margin: 15px 0 5px;
+      color: #333;
+    }
+
+    .menu-item p {
+      color: #555;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+    .menu-item button {
+      background: #e63946;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .menu-item button:hover {
+      background: #d62828;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #eee;
+      margin-top: 20px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🍔 Browse Our Menu</h1>
+    <p>Delicious food delivered to your doorstep</p>
+  </header>
+
+  <section class="menu-container">
+    <div class="menu-item">
+      <img src="https://images.unsplash.com/photo-1601924582971-df6d9f3d9cf3" alt="Pizza">
+      <h3>Cheese Pizza</h3>
+      <p>Fresh mozzarella, basil & tomato sauce</p>
+      <button>Add to Cart - ₹299</button>
+    </div>
+
+    <div class="menu-item">
+      <img src="https://images.unsplash.com/photo-1550547660-d9450f859349" alt="Burger">
+      <h3>Classic Burger</h3>
+      <p>Juicy beef patty with fresh veggies</p>
+      <button>Add to Cart - ₹199</button>
+    </div>
+
+    <div class="menu-item">
+      <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38" alt="Pasta">
+      <h3>Creamy Pasta</h3>
+      <p>Rich Alfredo sauce with mushrooms</p>
+      <button>Add to Cart - ₹249</button>
+    </div>
+
+    <div class="menu-item">
+      <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add" alt="Dessert">
+      <h3>Chocolate Cake</h3>
+      <p>Moist & rich layered chocolate delight</p>
+      <button>Add to Cart - ₹149</button>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Food Delivery | All Rights Reserved
+  </footer>
+</body>
+</html>
